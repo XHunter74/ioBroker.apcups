@@ -46,7 +46,7 @@
         "@tsconfig/node22": "^22.0.7",
         "@types/node": "^22.20.5",
         "globals": "^17.14.0",
-        "rimraf": "^6.0.1",
+        "rimraf": "^6.1.4",
         "typescript": "^6.0.3"
     },
     "main": "build/main.js",
